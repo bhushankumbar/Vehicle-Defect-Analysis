@@ -1,4 +1,4 @@
-# Vehicle Defect Analysis
+﻿# Vehicle Defect Analysis
 
 A Python, MySQL, and Power BI portfolio project analyzing NHTSA vehicle complaint data to help safety teams prioritize vehicle defects.
 
