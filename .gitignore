@@ -1,0 +1,5 @@
+*.csv
+*.zip
+output*.txt
+COMPLAINTS_RECEIVED_*/
+__pycache__/
