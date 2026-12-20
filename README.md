@@ -12,12 +12,12 @@ NHTSA Office of Defects Investigation consumer complaints, January 2020 to mid-D
 
 ## Tools
 
-Python (pandas) for cleaning; MySQL (CTEs, window functions, joins) for analysis; Power BI (DAX) for a three-page dashboard.
+Python (pandas) for cleaning; MySQL (CTEs, window functions) for analysis; Power BI (DAX) for a three-page dashboard.
 
 ## Approach
 
 Cleaned and prepared the complaint data in Python, excluding non-target components and unnecessary identifying and free-text fields.
-Analyzed complaint volume, severity, and trends in MySQL using CTEs, window functions, and joins.
+Analyzed complaint volume, severity, and trends in MySQL using CTEs, window functions.
 Built a three-page Power BI dashboard covering Overview, Safety Risk, and Emerging Issues.
 
 ## Key findings
